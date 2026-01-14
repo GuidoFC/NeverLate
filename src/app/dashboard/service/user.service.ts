@@ -129,6 +129,14 @@ export class UserService {
       secondLastName: 'Flores',
       role: 'Admin',
       email: 'isabel.cano@gestoria.com'
+    },
+    {
+      id: 16,
+      firstName: 'Juan',
+      lastName: 'Cano',
+      secondLastName: 'Flores',
+      role: 'Admin',
+      email: 'isabel.cano@gestoria.com'
     }
   ]);
 
